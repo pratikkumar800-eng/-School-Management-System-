@@ -1,0 +1,17 @@
+git clone https://github.com/<your-username>/school-management-system.git
+cd school-management-system
+mkdir school_management_system
+cd school_management_system
+echo "# Student Module" > student.py
+echo "# Teacher Module" > teacher.py
+echo "# Main System" > main.py
+cd ..
+git add .
+git commit -m "Initial commit with school management system directory and python files"
+git push origin main
+school-management-system/
+│
+└── school_management_system/
+      ├── student.py
+      ├── teacher.py
+      └── main.py
